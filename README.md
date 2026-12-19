@@ -37,20 +37,3 @@ With a working loopback, the receiver reads **`0xA6`**. The wire feeds the outgo
 [Read the API guide](https://github.com/shandi1ya/holdfast/blob/main/docs/API.md) · [Explore the tests](https://github.com/shandi1ya/holdfast/tree/main/tests)
 
 </details>
-
-## Design portfolio
-
-Choose a cover to open the case study.
-
-<a href="https://mancult-pied.vercel.app/ode.html"><img src="https://raw.githubusercontent.com/shandi1ya/mancult/main/images/card-ode-flyer.webp" width="21%" alt="Ode case study"></a>
-<a href="https://mancult-pied.vercel.app/desportivos.html"><img src="https://raw.githubusercontent.com/shandi1ya/mancult/main/images/card-desportivos-map.webp" width="44.55%" alt="Desportivos ’26 case study"></a>
-<a href="https://mancult-pied.vercel.app/vignette.html"><img src="https://raw.githubusercontent.com/shandi1ya/mancult/main/images/card-vignette-logo.webp" width="29.7%" alt="Vignette case study"></a>
-
-[Portfolio source](https://github.com/shandi1ya/mancult) · [Poster gallery](https://mancult-pied.vercel.app/posters.html)
-
-<details>
-<summary><strong>Hidden in the portfolio · Can you make Red wink?</strong></summary>
-
-Open [Red’s Delivery Run](https://mancult-pied.vercel.app/game/) and click the owl five times quickly on the title screen. That’s one of [eight hidden surprises](https://github.com/shandi1ya/mancult#spoilers-easter-eggs).
-
-</details>
