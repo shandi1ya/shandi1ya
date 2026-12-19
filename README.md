@@ -42,9 +42,9 @@ With a working loopback, the receiver reads **`0xA6`**. The wire feeds the outgo
 
 Choose a cover to open the case study.
 
-<a href="https://mancult-pied.vercel.app/ode.html"><img src="https://raw.githubusercontent.com/shandi1ya/mancult/main/images/card-ode-flyer.webp" width="31%" alt="Ode case study"></a>
-<a href="https://mancult-pied.vercel.app/desportivos.html"><img src="https://raw.githubusercontent.com/shandi1ya/mancult/main/images/card-desportivos-map.webp" width="31%" alt="Desportivos ’26 case study"></a>
-<a href="https://mancult-pied.vercel.app/vignette.html"><img src="https://raw.githubusercontent.com/shandi1ya/mancult/main/images/card-vignette-logo.webp" width="31%" alt="Vignette case study"></a>
+<a href="https://mancult-pied.vercel.app/ode.html"><img src="https://raw.githubusercontent.com/shandi1ya/mancult/main/images/card-ode-flyer.webp" width="21%" alt="Ode case study"></a>
+<a href="https://mancult-pied.vercel.app/desportivos.html"><img src="https://raw.githubusercontent.com/shandi1ya/mancult/main/images/card-desportivos-map.webp" width="44.55%" alt="Desportivos ’26 case study"></a>
+<a href="https://mancult-pied.vercel.app/vignette.html"><img src="https://raw.githubusercontent.com/shandi1ya/mancult/main/images/card-vignette-logo.webp" width="29.7%" alt="Vignette case study"></a>
 
 [Portfolio source](https://github.com/shandi1ya/mancult) · [Poster gallery](https://mancult-pied.vercel.app/posters.html)
 
